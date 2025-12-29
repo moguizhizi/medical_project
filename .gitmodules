@@ -1,0 +1,3 @@
+[submodule "Med-MIM"]
+	path = Med-MIM
+	url = https://github.com/Xikai97/Med-MIM.git
