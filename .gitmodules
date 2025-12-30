@@ -1,3 +1,6 @@
 [submodule "Med-MIM"]
 	path = Med-MIM
 	url = https://github.com/Xikai97/Med-MIM.git
+[submodule "RADM"]
+	path = RADM
+	url = https://github.com/XiaochenWang-PSU/RADM.git
