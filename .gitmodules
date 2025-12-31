@@ -4,3 +4,6 @@
 [submodule "RADM"]
 	path = RADM
 	url = https://github.com/XiaochenWang-PSU/RADM.git
+[submodule "PrimeKG"]
+	path = PrimeKG
+	url = https://github.com/mims-harvard/PrimeKG.git
